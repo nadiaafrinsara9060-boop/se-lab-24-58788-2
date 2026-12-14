@@ -1,0 +1,13 @@
+Card Serial: T-01
+
+User Story:
+
+As a patient, I want to log in and log out of my account so that I can securely access and leave my account.
+
+Acceptance Criteria:
+
+1. User must enter a username.
+2. User must enter a password.
+3. The system must verify login credentials.
+4. Incorrect credentials must show an error.
+5. The user must be able to log out successfully.
