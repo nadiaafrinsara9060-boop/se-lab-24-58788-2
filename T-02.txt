@@ -1,0 +1,16 @@
+Card Serial: T-02
+
+Title: Patient Registration
+
+User Story:
+
+As a patient, I want to register a new account using my personal information so that I can access the clinic management system.
+
+Acceptance Criteria:
+
+1. User must enter a username.
+2. User must enter an email address.
+3. User must enter a password.
+4. The system must validate the information.
+5. The system must create a new account after successful validation.
+
